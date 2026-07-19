@@ -1,0 +1,158 @@
+@media screen and (max-width: 915px){
+    header .menu-desktop, header .btn{
+        display: none;
+    }
+
+    header .btn-menu-mob{
+    display: block;
+}
+
+}
+
+@media screen and (max-width: 875px){
+
+                            /* Responsivo da hero*/
+    
+.hero-site .txt h1{
+    font-size: 3em;
+    line-height: 45px; /* DEIXA OS texto da linha de ciuma e em baixo mais proiximos*/
+    
+}
+
+.hero-site .txt  p{
+    font-size: 14px;
+
+}
+
+.hero-site .txt  p span{
+    display: inline;
+}
+
+.hero-site button{
+   font-size: 18px;
+}
+/* Responsiveis das fotos*/
+
+
+
+.vantagens .img-itens img {
+   width: 100%;
+   margin-left: 0 ;
+   
+   
+
+   
+}
+
+.vantagens .itens-container{
+
+    flex-direction: column; /* Essa tag e esssencial pois direciona de uma vez que tudo fica em colouna de uma vez so */
+}
+
+
+
+.vantagens .itens-container .esquerda{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 420px;
+    margin: 10px 19%;
+    filter: drop-shadow(5px 5px #0d0c0c);
+    border-radius: 20px;
+    margin-bottom: 15px;
+    margin-left: 0;                              /*  < Aqui de B.O para separar a imagem do texto*/  
+    margin-right: 50px;
+}
+
+.vantagens .itens-container .item-1{
+    order: 1;
+}
+
+.vantagens .itens-container .item-2{
+    order: 0;
+
+}
+
+
+.txt-contato, .icons-contatos{      /* Quando coloco uma virgula entre duas classe, que dizer que eu vou usar mesma condições de configurações */
+display: block;
+width: 100%;    /* isso e um bug aqui dentro do CSS qu e  quando coloca o display: inline-block; eles ganha uma margem do lado direito e na parte de baixo de 4px.   esse e poderoso para pequenas estrutura ja o display flex para container de filhos, tipo  layout*/
+  /* alinha tudo reto*/
+}
+
+.meios-de-contatos .txt-contato h3{
+    font-size: 2em;
+    line-height: 45px;
+}
+
+.meios-de-contatos .txt-contato  p{
+     margin-bottom: 20px;
+}
+
+
+.meios-de-contatos .txt-contato p {
+    font-size: 20px;
+    color: #0b0b0b;
+}
+  
+/*  Botoes dos contatos*/
+
+
+
+.meios-de-contatos .icons-contatos button{
+    
+    width: 100%;
+}
+
+.meios-de-contatos .icons-contatos button:hover{
+    background-color: #000;
+}
+
+         /* estilo da seção Hoteis*/
+
+
+.Hoteis h3{
+    font-size: 2em;
+    line-height: 30px;
+    
+}
+
+.Hoteis p {
+    margin: 16px 0;
+    font-size: 20px;
+    font-weight: 300;
+    
+}
+
+/* Estilo da sessão Como  funciona*/
+
+
+
+.txt-funciona, .Instrucoes{
+    display: block;
+    width: 100%;
+   
+}
+
+.como-funciona, .Instrucoes{
+    position: static;
+}
+
+.como-funciona .txt-funciona h3{
+    font-size: 3em;
+    line-height: 90%;
+    font-weight: 200;
+
+}
+.Instrucoes .instru-box{
+   
+    flex-direction: column;
+    text-align: center;
+
+
+   
+}
+
+
+}
